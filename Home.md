@@ -3,33 +3,33 @@
 * Correo
 * Servicio expuesto	
 	
-Segunda Fase
-		Facebook
-		Google +
+**Segunda Fase**
+*Facebook
+*Google +
 
-Administracion de  alarmas
-	Ubicacion 
-	Rango de dias
-	Rango de tiempo
+**Administracion de  alarmas**
+*Ubicacion 
+*Rango de dias
+*Rango de tiempo
 
-Ejecucion de la alarma
-	Google maps
-	Maps instalado
-	Validacion de ubicacion 
-	Validacion de tiempo
-	Notificaciones
+**Ejecucion de la alarma**
+*Google maps
+*Maps instalado
+*Validacion de ubicacion 
+*Validacion de tiempo
+*Notificaciones
 
-Advertising
-	Revisar propaganda
+**Advertising**
+*Revisar propaganda
 
 
-Data Basica
+**Data Basica**
+*Nombre
+*Correo
 
-Nombre
-Correo
+**DB segunda fase**
+*validar correo
 
-DB segunda fase validar correo
-DB segunda fase
 
 La pantalla principal
 
