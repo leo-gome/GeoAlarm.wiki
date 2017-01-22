@@ -1,4 +1,4 @@
-Registro
+ ${bold}Registro$
 	Data basica
 	Correo
 		Servicio expuesto
