@@ -4,34 +4,33 @@
 * Servicio expuesto	
 	
 **Segunda Fase**
-*Facebook
-*Google +
+* Facebook
+* Google +
 
 **Administracion de  alarmas**
-*Ubicacion 
-*Rango de dias
-*Rango de tiempo
+* Ubicacion 
+* Rango de dias
+* Rango de tiempo
 
 **Ejecucion de la alarma**
-*Google maps
-*Maps instalado
-*Validacion de ubicacion 
-*Validacion de tiempo
-*Notificaciones
+* Google maps
+* Maps instalado
+* Validacion de ubicacion 
+* Validacion de tiempo
+* Notificaciones
 
 **Advertising**
-*Revisar propaganda
+* Revisar propaganda
 
 
 **Data Basica**
-*Nombre
-*Correo
+* Nombre
+* Correo
 
 **DB segunda fase**
-*validar correo
+* Validar correo
 
-
-La pantalla principal
+**La pantalla principal**
 
 Mostar el mapa con los puntos de alarma, tocar cada punto para obtener informacion de la alarma.
 
