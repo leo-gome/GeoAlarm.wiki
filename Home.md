@@ -1,8 +1,7 @@
- ${bold}Registro$
-	Data basica
-	Correo
-		Servicio expuesto
-		
+**Registro**
+* Data basica
+* Correo
+* Servicio expuesto	
 	
 Segunda Fase
 		Facebook
