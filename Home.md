@@ -57,6 +57,7 @@ en las pantallas de la aplicacion debe haber espacio para mostrar el advertising
 
 
 **Crear cuenta en GIT listo**
+
 Revisar el esquema de persistencia en los SO Por objetos, por archivos, manejo DB (Revisar este tema)
 Pruebas de persistencia en xamarin (IOS, Android)
 Avance de desarrollo los miercoles 
